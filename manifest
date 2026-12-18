@@ -13,9 +13,9 @@ desc                  = """
 <p><font color="green">7.密码本：</font><br/>存你的密码，使用 AES-256-GCM 算法加密全部密码本内容</p>
 <p><font color="green">8.任务待办：</font><br/>记录你的计划、任务、待办</p>
 <p><font color="blue">默认账号：<b>admin</b> 密码：<b>123456</b></font>。</p>
-"""
-platform              = x86
+"""	去1111A
 source                = thirdparty
+platform              = x86
 maintainer            = 左平
 maintainer_url        = https://club.fnnas.com/forum.php?mod=viewthread&tid=45704
 distributor           = 左平
@@ -28,5 +28,14 @@ service_port          = 10029
 checkport             = true
 disable_authorization_path = false
 changelog             = """
-1.减少应用的内存占用
+1.减少分词功能对内存的占用，在设置分词设置中修改配置，需重启，小内存设备可直接关闭分词功能。
+2.界面美化，增加动画效果。
+3.交互优化。
+4.一键登录支持绑定飞牛账号。
+5.便签支持 Ctrl+S 保存（编辑时），Ctrl+K 唤起命令面板（全局），Ctrl+F 搜索（列表页），Ctrl+Z/Y 画板撤销重做，Ctrl+C/V/D/G 画板对象操作，Ctrl+F 查找替换（编辑页），Ctrl+A 全选（编辑页），Ctrl+Z 撤销（编辑页）。Alt+B 首页便签列表批量面板。常规编辑器中默认支持的快捷键：Ctrl+B / Ctrl+I / Ctrl+U 加粗 / 斜体 / 下划线，Ctrl+E 行内代码，Ctrl+Shift+S 删除线，Ctrl+Alt+1-6 标题1-6，Ctrl+Shift+B 引用块，Ctrl+Alt+C 代码块，Ctrl+Z / Ctrl+Y / Ctrl+Shift+Z 撤销 / 重做。
+6.便签列表增加批量操作：全选、反选、跨页选、分类、标签、置顶、收藏、提醒、颜色、分享、导出、复制、合并、删除功能。
+7.设置中增加使用说明帮助文档。
+8.logo风格统一。
+9.备份支持 WebDAV 异地备份。
+10.其他优化。
 """

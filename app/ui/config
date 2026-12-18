@@ -4,12 +4,13 @@
             "title": "便签",
             "icon": "images/icon_{0}.png",
             "type": "iframe",
+			"protocol":"",
             "url": "/app/note",
             "gatewaySocket":"note.sock",
             "gatewayPrefix":"/app/note",
             "allUsers": true,
             "control": {
-              "accessPerm": "editable"
+              "accessPerm": "hidden"
             }
         }
     }
