@@ -1,7 +1,7 @@
 ## 应用说明
 > App.Bin.note <br/>
 > 名称：便签 <br/>
-> 版本：1.2.7 <br/>
+> 版本：1.2.8 <br/>
 > 一款功能丰富的便签应用。<br/>
 支持多类型便签，<br/>
 &nbsp;1.常规便签：<br/>
@@ -18,7 +18,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;存你的附件文件<br/>
 &nbsp;7.密码本类型：<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;存你的密码，使用 AES-256-GCM 算法加密全部密码本内容<br/>
-&nbsp;7.任务待办类型：<br/>
+&nbsp;8.任务待办类型：<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;记录你的计划、任务、待办<br/>
 默认账号：<b>admin</b> 密码：<b>123456</b>
 
