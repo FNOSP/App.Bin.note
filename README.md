@@ -1,5 +1,4 @@
 ## 应用说明
-> App.Bin.note <br/>
 > 名称：便签 <br/>
 > 版本：1.2.8 <br/>
 > 一款功能丰富的便签应用。<br/>
@@ -20,7 +19,6 @@
 &nbsp;&nbsp;&nbsp;&nbsp;存你的密码，使用 AES-256-GCM 算法加密全部密码本内容<br/>
 &nbsp;8.任务待办类型：<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;记录你的计划、任务、待办<br/>
-默认账号：<b>admin</b> 密码：<b>123456</b>
 
 ## 更多详情查看飞牛论坛交流帖
 > https://club.fnnas.com/forum.php?mod=viewthread&tid=45704
@@ -28,13 +26,6 @@
 ## Docker版本
 > https://hub.docker.com/r/zuoping1/note<br/>
 > docker pull zuoping1/note:latest<br/>
-
-## 在你的 Linux 服务器中部署
-下载仓库 /app/server/note 中的二进制文件，上传到你的服务器，服务器开放 10029 端口或宝塔反代到 https://127.0.0.1:10029 访问。<br/>
-运行 x86/amd64 的 note：<br/>
-> chmod 755 note <br/>
-> chown www:www note <br/>
-> ./note
 
 ## 免责声明
 > 本应用为免费非商业工具，仅供个人学习与测试使用。开发者不对服务的稳定性、数据安全性作任何保证，使用风险由您自行承担。严禁用于违法违规用途。
